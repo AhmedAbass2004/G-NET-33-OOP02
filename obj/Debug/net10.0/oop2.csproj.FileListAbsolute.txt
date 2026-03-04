@@ -1,0 +1,14 @@
+C:\Users\ahmed\Desktop\oop2\bin\Debug\net10.0\oop2.exe
+C:\Users\ahmed\Desktop\oop2\bin\Debug\net10.0\oop2.deps.json
+C:\Users\ahmed\Desktop\oop2\bin\Debug\net10.0\oop2.runtimeconfig.json
+C:\Users\ahmed\Desktop\oop2\bin\Debug\net10.0\oop2.dll
+C:\Users\ahmed\Desktop\oop2\bin\Debug\net10.0\oop2.pdb
+C:\Users\ahmed\Desktop\oop2\obj\Debug\net10.0\oop2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ahmed\Desktop\oop2\obj\Debug\net10.0\oop2.AssemblyInfoInputs.cache
+C:\Users\ahmed\Desktop\oop2\obj\Debug\net10.0\oop2.AssemblyInfo.cs
+C:\Users\ahmed\Desktop\oop2\obj\Debug\net10.0\oop2.csproj.CoreCompileInputs.cache
+C:\Users\ahmed\Desktop\oop2\obj\Debug\net10.0\oop2.dll
+C:\Users\ahmed\Desktop\oop2\obj\Debug\net10.0\refint\oop2.dll
+C:\Users\ahmed\Desktop\oop2\obj\Debug\net10.0\oop2.pdb
+C:\Users\ahmed\Desktop\oop2\obj\Debug\net10.0\oop2.genruntimeconfig.cache
+C:\Users\ahmed\Desktop\oop2\obj\Debug\net10.0\ref\oop2.dll
